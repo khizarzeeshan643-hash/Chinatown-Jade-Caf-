@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinatown &amp; Jade Café | Szechuan cuisine and all-day café in Multan</title>
+<meta name="description" content="Chinatown &amp; Jade Café on Main Abdali Road, Multan. Szechuan cuisine, all-day breakfast, sandwiches, burgers, pizzas, desserts and cakes. Dine-in, takeout and delivery, open 10 AM to 12 AM daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo">Chinatown <i>&amp;</i> Jade</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="links" id="links">
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reserve">Reserve</a>
+    <a href="#visit">Visit</a>
+    <a href="#" class="btn btn-red" data-wa="Hi Chinatown &amp; Jade Café, I would like to place an order.">Order now</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="kicker">Szechuan cuisine and all-day café, Multan</p>
+    <h1>Szechuan classics and café favourites, until midnight.</h1>
+    <p class="lead">Dumplings, kung pao and juha fish from the Chinatown kitchen. Breakfast, sandwiches, pizzas and desserts from Jade Café. One address on Main Abdali Road.</p>
+    <div class="cta">
+      <a href="#reserve" class="btn btn-red">Reserve a table</a>
+      <a href="#menu" class="btn btn-line">See the menu</a>
+    </div>
+  </div>
+  <div class="hero-photos">
+    <img class="p1" data-img="pepperfish" alt="Spicy pepper fish with green chillies and red chilli peppers">
+    <img class="p2" data-img="jadeplatter" alt="Three-tier stand with fried bites, sandwiches and pastries, with a green drink and soup">
+  </div>
+</section>
+
+<section class="strip">
+  <div><b>4.2 / 5</b><span>2,117 Google reviews</span></div>
+  <div><b>10 AM to 12 AM</b><span>Every day</span></div>
+  <div><b>Rs 1,000 to 4,000</b><span>per person</span></div>
+  <div><b>Dine-in, takeout, delivery</b><span>No-contact delivery available</span></div>
+</section>
+
+<section class="about" id="about">
+  <img class="about-photo reveal" data-img="interior" alt="Dining hall with floral and olive green chairs, dark wood tables and a red buffet counter">
+  <div class="about-text reveal">
+    <h2>Two kitchens, one table</h2>
+    <p>Chinatown &amp; Jade Café is a restaurant on Main Abdali Road in Multan, opposite ZTBL Bank. The wide dining hall has floral armchairs, olive green seats and dark wood tables.</p>
+    <div class="two">
+      <div class="card red"><h3>Chinatown</h3><p>Szechuan cuisine: soups, prawns, dumplings, fish, chicken and beef dishes, fried rice and noodles.</p></div>
+      <div class="card aqua"><h3>Jade Café</h3><p>All-day breakfast, sandwiches, burgers, pizzas, desserts, cakes and drinks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="reveal">Menu</h2>
+    <p class="note" id="priceNote"></p>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="items" id="items"></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <h2 class="reveal">From our kitchen</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Hungry? We can bring it to you.</h2>
+  <p>Order delivery on foodpanda, or send your takeout order on WhatsApp.</p>
+  <div class="cta center">
+    <a href="#" class="btn btn-gold" id="fp" target="_blank" rel="noopener">Order delivery on foodpanda</a>
+    <a href="#" class="btn btn-line" data-wa="Hi Chinatown &amp; Jade Café, I would like to order takeout.">Order takeout on WhatsApp</a>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="wrap narrow">
+    <h2 class="reveal">Reserve a table</h2>
+    <p class="note">Fill this in and WhatsApp opens with your message ready to send.</p>
+    <form id="form" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9 or more</option></select></label>
+      <label>Date<input type="date" name="date" required></label>
+      <label>Time<input type="time" name="time" required></label>
+      <label class="full">Note (optional)<textarea name="note" rows="3"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-red full" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 class="reveal">Visit us</h2>
+      <p class="addr">Main Abdali Rd, opposite ZTBL Bank, near UBL &amp; Standard Chartered Bank, Adali Colony, Multan 66000, Pakistan</p>
+      <table class="hours" id="hours"></table>
+      <p><a id="tel" href="#">+92 300 1785656</a></p>
+      <div class="cta">
+        <a class="btn btn-gold" id="dir" target="_blank" rel="noopener" href="#">Get directions</a>
+        <a class="btn btn-line" id="ig" target="_blank" rel="noopener" href="#">Instagram</a>
+        <a class="btn btn-line" id="fb" target="_blank" rel="noopener" href="#">Facebook</a>
+      </div>
+    </div>
+    <iframe title="Chinatown &amp; Jade Café on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" id="map"></iframe>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">Chinatown <i>&amp;</i> Jade</span>
+  <span>Main Abdali Road, Multan</span>
+  <span>&copy; <span id="yr"></span> Chinatown &amp; Jade Café</span>
+</footer>
+
+<a href="#" class="wa-float" data-wa="Hi Chinatown &amp; Jade Café, I have a question." aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.4-.2-3.7 1.2 1.2-3.6-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 5.3c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3s1.4 3.5 1.6 3.7c.2.2 2.6 4.2 6.5 5.7 3.2 1.3 3.9 1 4.6.9.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8l-.7-.4-2.3-1.1c-.3-.1-.6-.2-.8.2l-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.2-.6-.5-.5-.7-.5z"/></svg>
+</a>
+
+<div class="lightbox" id="lb" hidden><button id="lbx" aria-label="Close">&times;</button><img alt=""></div>
+
+<script src="script.js"></script>
+</body>
+</html>
